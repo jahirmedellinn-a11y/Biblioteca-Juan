@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BibliotecaApp.Views.ReportesPage"
+             Title="Reportes">
+
+    <VerticalStackLayout Padding="20" Spacing="14">
+        <Label Text="Resumen de biblioteca" FontSize="22" FontAttributes="Bold" />
+
+        <Border Padding="14">
+            <VerticalStackLayout Spacing="6">
+                <Label x:Name="TotalLibrosLabel" Text="Total de libros: 0" FontSize="16" />
+                <Label x:Name="DisponiblesLabel" Text="Libros disponibles: 0" FontSize="16" />
+                <Label x:Name="PrestadosLibrosLabel" Text="Libros prestados: 0" FontSize="16" />
+                <Label x:Name="TotalUsuariosLabel" Text="Total de usuarios: 0" FontSize="16" />
+                <Label x:Name="PrestamosActivosLabel" Text="Prestamos activos: 0" FontSize="16" />
+                <Label x:Name="TotalPrestamosLabel" Text="Total de prestamos: 0" FontSize="16" />
+            </VerticalStackLayout>
+        </Border>
+
+        <Button Text="Actualizar reporte" Clicked="OnActualizarClicked" />
+    </VerticalStackLayout>
+
+</ContentPage>
